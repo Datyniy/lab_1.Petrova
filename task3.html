@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/task3.css">
+    <title>Генератор безпечного логіну</title>
+</head>
+<body>
+    <header>
+        <nav>
+        <a href="index.html">Головна</a>
+        <a href="task1.html">Завдання 1</a>
+        <a href="task2.html">Завдання 2</a>
+        <a href="task3.html">Завдання 3</a>
+    </nav>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h1>Генератор безпечного логіну</h1>
+            <p class="small">Введіть ваше ім'я та прізвище, щоб згенерувати безпечний логін:</p>
+            
+            <div class="row">
+                <input id="name" type="text" placeholder="Ім'я">
+                <input id="surname" type="text" placeholder="Прізвище">
+                <button onclick="gen()">Згенерувати</button>
+            </div>
+            <div id="out" class="out"></div>
+        </div>
+    </div>
+
+    <script src="JS/task3.js"></script>
+</body>
+</html>

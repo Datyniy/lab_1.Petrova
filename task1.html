@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/task1.css">
+    <title>Конвектор памʼяті</title>
+</head>
+<body>
+    <header>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="task1.html">Завдання 1</a>
+        <a href="task2.html">Завдання 2</a>
+        <a href="task3.html">Завдання 3</a>
+    </nav>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h1>Завдання 10: Переведення памʼяті</h1>
+            <p class="small">B, KB, MB, GB, TB (1 KB = 1024 B)</p>
+
+            <div class="row">
+                <input id="v" type="text" placeholder="Введи число">
+                <select id="from">
+                    <option value="B">B</option>
+                    <option value="KB">KB</option>
+                    <option value="MB">MB</option>
+                    <option value="GB">GB</option>
+                    <option value="TB">TB</option>
+                </select>
+                <span>→</span>
+                <select id="to">
+                    <option value="B">B</option>
+                    <option value="KB">KB</option>
+                    <option value="MB">MB</option>
+                    <option value="GB">GB</option>
+                    <option value="TB">TB</option>
+                </select>
+                <button onclick="run()">Перевести</button>
+            </div>
+
+            <div id="out" class="out"></div>    
+        </div>
+    </div>
+    <script src="JS/task1.js"></script>
+</body>
+</html>

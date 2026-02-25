@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/task2.css">
+    <title>Калькулятор оцінки з вагами</title>
+</head>
+<body>
+    <header>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="task1.html">Завдання 1</a>
+        <a href="task2.html">Завдання 2</a>
+        <a href="task3.html">Завдання 3</a>
+    </nav>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h1>Калькулятор оцінки з вагами</h1>
+            <p class="small">Введи бали (0-100) і ваги (%). Сума ваг має бути 100.</p>
+
+            <div class="row">
+                <input id="h" type="text" placeholder="Дз (0-100)">
+                <input id="k" type="text" placeholder="Кр (0-100)">
+                <input id="e" type="text" placeholder="Екзамен (0-100)">
+            </div>
+
+            <div class="row">
+                <input id="wh" type="text" placeholder="Вага дз (%)">
+                <input id="wk" type="text" placeholder="Вага кр (%)">
+                <input id="we" type="text" placeholder="Вага екзамену (%)">
+                <button onclick="calcGrade()">Порахувати</button>
+            </div>
+            
+            <div id="out" class="out"></div>
+        </div>
+    </div>
+
+    <script src="JS/task2.js"></script>
+</body>
+</html>
